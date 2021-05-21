@@ -1,0 +1,1 @@
+Here u can find dumb stuff about my garbage project!
